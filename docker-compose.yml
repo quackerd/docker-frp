@@ -7,7 +7,7 @@ networks:
 
 services:
   service:
-    image: docker.io/quackerd/frp:latest
+    image: ghcr.io/quackerd/frp:latest
     restart: unless-stopped
     networks:
       br-frp:
