@@ -13,7 +13,7 @@ fi
 
 echo "FRP_VER = ${VER}"
 
-REPO="docker.io/quackerd/frp"
+REPO="ghcr.io/quackerd/frp"
 echo "FRP_TAG=${REPO}:${VER}" >> "$OUT"
 echo "FRP_TAG_LATEST=${REPO}:latest" >> "$OUT"
 printf "%s" "$JSON" > release.json
